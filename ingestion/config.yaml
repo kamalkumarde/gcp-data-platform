@@ -1,0 +1,5 @@
+api_url: "https://jsonplaceholder.typicode.com/users"
+gcs_landing_bucket: "gcp-pipe-478211-dp-landing-dev"
+file: "student_exam_scores.csv" 
+bq_dataset: "bronze_dev"
+bq_table: "users"
